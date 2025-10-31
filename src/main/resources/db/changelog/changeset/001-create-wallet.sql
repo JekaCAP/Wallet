@@ -1,0 +1,4 @@
+CREATE TABLE wallet (
+    id UUID PRIMARY KEY,
+    balance NUMERIC(19,2) NOT NULL DEFAULT 0.00
+);
